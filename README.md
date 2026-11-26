@@ -111,8 +111,4 @@ Eight years, six chapters. The full scroll-driven version is on the [portfolio](
 - **Languages:** Thai (native), English (working proficiency)
 
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Pzquzer&show_icons=true&hide_border=true&theme=default" alt="GitHub stats for Pzquzer" />
-</p>
-
 <p align="center"><sub>Known as Tan · Based in Bangkok · Open to interesting integration problems</sub></p>

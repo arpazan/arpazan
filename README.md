@@ -1,110 +1,118 @@
-# Pattanapong Paspisanu
+<h1 align="center">Hi, I'm Tan 👋</h1>
 
-Senior Software Engineer | Full-stack Developer | System Analyst | Team Lead
+<p align="center">
+  <b>Pattanapong Paspisanu</b> · Senior Software Engineer · Dev Lead at Forviz · Bangkok
+</p>
 
-Email: [paddlepop15@gmail.com](mailto:paddlepop15@gmail.com) | LinkedIn: [linkedin.com/in/pattanapong-paspisanu-24753a207](https://www.linkedin.com/in/pattanapong-paspisanu-24753a207)
+<p align="center">
+  <a href="https://arpazan.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-arpazan.vercel.app-111111?style=for-the-badge&logo=vercel&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/pattanapong-paspisanu-24753a207"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Pattanapong%20Paspisanu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:paddlepop15@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-paddlepop15%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+</p>
 
-## Professional Summary
+---
 
-Full-stack software developer with about 8 years of experience (2018 - present). Currently a System Analyst (SA) and Dev Lead for teams of 3-5 on government and state-enterprise projects for Airports of Thailand, the Department of Highways and the Ministry of Defence. Works mainly in PHP (Laravel), Go and Node.js / TypeScript (NestJS) on the back-end and React / Next.js on the front-end. Strongest in system and architecture design, SAP S/4HANA integration, and bank payment integration (KTB, SCB, TTB). Built resident platforms used across about 500 real-estate projects, deployed with Docker and Kubernetes on AWS.
+## About me
 
-## Technical Skills
+I have been building web systems end to end since 2018. Most of my work is on government and state-enterprise platforms in Thailand: Airports of Thailand, Department of Highways, Ministry of Defence, Toyota (TDEM), and resident platforms for AP Thailand, Supalai, Origin and Frasers.
 
-**Back-end (Backend):** PHP / Laravel, Go / Golang (3 yrs), Node.js / TypeScript: NestJS (2 yrs), Fastify
+At Forviz I lead teams of 3 to 5 engineers and usually own the system analyst role as well. That means gathering requirements with the client, designing the integration flows, defining the API contracts in Postman or Bruno before anyone writes code, then splitting the work and reviewing it through to delivery.
 
-**API Design:** REST API, gRPC, Webhook, WebSocket, contract-first with Postman and Bruno
+```text
+Contract first.  Code follows.
+If I can't test it in a pipeline, it isn't finished.
+I automate what the team does every day.
+```
 
-**Front-end (Frontend):** JavaScript / TypeScript, Next.js (1 yr), React (2 yrs), React Admin, Tailwind CSS, shadcn/ui (6 mos), Radix UI (6 mos)
+## What I'm working on now
 
-**Authentication:** Basic Auth, JWT, Keycloak, Azure AD
+**AOT E-Invoice** (Airports of Thailand) · System Analyst / Dev Lead · 2026 to present
 
-**Messaging:** RabbitMQ (2 yrs)
+A self-service portal where about 2,000 airport tenant companies view and pay their invoices, plus an admin portal for AOT staff with Azure AD sign-in, bank callback review and transfer approvals.
 
-**Database:** SQL, PostgreSQL, MySQL, MSSQL (SQL Server), Redis
+- SAP S/4HANA integration in both directions: invoices, credit notes and attachments in, clear/reverse status and payment results posted back to accounting automatically.
+- Payment integration with three banks (KTB, SCB, TTB) over bill-payment and host-to-host APIs, including international transfers.
+- Next.js and shadcn/ui on the front, NestJS on the back, contracts defined before implementation.
 
-**Cloud (AWS):** S3, EC2, ECR, CloudFront, RDS
+## Highlights
 
-**DevOps / Container:** Docker, Docker Compose, Docker Swarm, Kubernetes, Git, GitLab CI/CD, SonarQube
+| Year | Project | What I did |
+| --- | --- | --- |
+| 2026 | **AOT E-Invoice** · Airports of Thailand | Dev Lead and SA. SAP S/4HANA and three-bank payment integration for about 2,000 tenants. |
+| 2025 | **GitLab CI/CD + Claude Code** · Forviz team | Cut the team's deploy routine from about 2 hours to 10 minutes. Now the whole team's standard. |
+| 2025 | **SDO** · Ministry of Defence Secretariat | Migrated an internal website off the legacy system and built the staff performance evaluation system. |
+| 2025 | **Venue** · Forviz product | ETL/ELT automation with n8n pulling data from source systems into the platform. |
+| 2023 | **M-Flow** · Department of Highways | Designed and led the platform for administrative fine cases at the Bureau of Intercity Motorways. NestJS, contract-first APIs. |
+| 2023 | **Toyota CPS** · Toyota Daihatsu Engineering and Manufacturing | Go back-end services and front-end for a Centralized Pricing System covering thousands of imported parts, updating TDEM operations in real time. |
+| 2020 | **Smart World / SSM Juristic** · AP Thailand | Resident and juristic-person apps for about 300 projects. Delivered v2.0 with a Firebase Cloud Messaging queue sized for 100,000 messages. Same platform for Supalai, Origin and Frasers. |
+| 2018 | **EXIM Knowledge Center** · Export-Import Bank of Thailand | Personalised News & Blogs per department and interests, plus an internal chat system. |
+| 2018 | **National Housing Authority** | Internal website and a database migration from MySQL to Oracle. |
 
-**Automation / Data:** n8n (ETL/ELT workflows)
+## Stack
 
-**System Design:** System architecture design, Server sizing, Monorepo for microservices, Design patterns, dbdiagram, Mermaid
+**Build**
 
-**Testing:** Unit testing, E2E testing, Playwright, Chrome DevTools
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-**Tools / OS:** Ubuntu, Linux command line (basic), VS Code, Postman, Bruno, DBeaver, Confluence
+**Run**
 
-**AI Tools:** Claude Code, Claude (chat, scheduled tasks, artifacts), ECC (affaan-m/ecc), skills: archify, humanizer
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Kong](https://img.shields.io/badge/Kong_Gateway-003459?style=flat-square&logo=kong&logoColor=white)
 
-## Key Strengths
+**Practice**
 
-- **Back-end design:** Design monorepo structures for microservices and pick the design pattern that fits each problem, such as Repository, Factory, Strategy, Observer, Adapter or Decorator.
-- **Testing:** Write unit and E2E tests with Playwright and debug with Chrome DevTools.
-- **Automation with AI:** Built Claude commands for the team's daily routines, such as deployment and deploy notes. Deployment time went from about 2 hours to 10 minutes.
-- **Structured AI workflow:** Keep project knowledge in a single source of truth that AI tools reference while working, and share work with the team through Claude artifacts.
-- **API design:** Choose the API style that fits each integration (REST, gRPC, Webhook, WebSocket) and work contract-first: the API contract is defined and shared in Postman or Bruno before implementation starts.
-- **CI pipeline:** Built and maintain GitLab CI/CD pipelines that run unit tests, scan with SonarQube, then build Docker images.
+![GitLab CI](https://img.shields.io/badge/GitLab_CI%2FCD-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white)
+![Azure AD](https://img.shields.io/badge/Azure_AD-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 
-## Work Experience
+**Also:** gRPC, REST, WebSocket, MySQL, MSSQL, Oracle, Firebase Cloud Messaging, SAP S/4HANA integration, Postman, Bruno
 
-### Developer / System Analyst / Dev Lead | Forviz Co., Ltd.
+## How the stack grew
 
-2020 - present (about 6 years)
+Eight years, six chapters. The full scroll-driven version is on the [portfolio](https://arpazan.vercel.app/).
 
-Lead a team of 3-5 engineers from system analysis and design through delivery of web and mobile applications for government and enterprise clients, from requirements gathering to production deployment.
+| Year | Chapter | What changed |
+| --- | --- | --- |
+| 2018 | Learning the back-end | Laravel, jQuery, MySQL to Oracle migration, Nginx. Learned what happens between the browser and the database. |
+| 2020 | Scale changes everything | AWS (S3, RDS, SQS, Elastic Beanstalk, CloudFront), Firebase FCM. Back-end became environments, queues and uptime. |
+| 2023 | Distributed thinking | Go, gRPC, Docker, Kubernetes, PostgreSQL. Started designing for the whole system, not a single server. |
+| 2024 | Structure and contracts | NestJS, Fastify, RabbitMQ, Redis, React Admin, Tailwind. The API contract went into Postman or Bruno before the first line of code. |
+| 2025 | Production-grade systems | GitLab CI/CD, SonarQube, Playwright, k6, Grafana, Kong Gateway, n8n, Claude Code. Done means the pipeline tests it, scans it and ships it. |
+| 2026 | Integration is the product | SAP S/4HANA, bank payment APIs, Next.js, shadcn/ui, Azure AD. The hard part was never the screens. It was the contracts. |
 
-**Business**
+## How I work
 
-- Reviewed the sales backlog with the COO to find revenue opportunities and set monthly priorities, which gave the team a clearer view of the pipeline.
+- **Contract-first APIs.** REST, gRPC, webhook or WebSocket, whichever fits the integration. The contract is shared in Postman or Bruno first.
+- **Structure that scales.** NestJS or Go, patterns picked per problem, one monorepo the team can navigate.
+- **Data owned per context.** Each service owns its PostgreSQL or Redis store. Events cross the boundary through RabbitMQ.
+- **Shipped by the pipeline.** Tests, SonarQube scan, Docker image build on every push through GitLab CI/CD onto Kubernetes.
+- **Routine is automated.** Deploys, deploy notes and ETL/ELT run through Claude Code and n8n, not by hand.
 
-Project: AOT E-Invoice (Airports of Thailand PCL) | Role: System Analyst / Dev Lead | Web Application | 2026 - present
+## Background
 
-- Web portal where about 2,000 airport tenant companies view and pay their invoices online on their own, integrated with SAP S/4HANA in both directions.
-- As System Analyst / Dev Lead: gathered requirements with AOT, designed the bank integration flow, split the work and reviewed code for a team of 3-5.
-- SAP integration: receives invoices, credit notes and attachments, updates clear/reverse status, and posts payment results back to accounting automatically.
-- Payment integration with 3 banks: KTB (Page-2-Page, Pay-in Slip DirectLink, Thai QR Tag 30), SCB (Pay-in Slip host-to-host, Redirect Pay), TTB (Bill Payment verify/confirm), plus international transfers.
-- Customer Portal: registration, invoice dashboard, payment cart, payment history, support tickets, news and FAQ, and delegated access for users in the same organization.
-- Admin Portal: Azure AD sign-in, customer and registration management, bank payment callback review, international transfer approval, ticket replies, announcements and reports.
+- **B.Sc. Information Technology**, Suan Sunandha Rajabhat University, 2014 to 2018
+- **Languages:** Thai (native), English (working proficiency)
 
-Project: SDO, Ministry of Defence | Role: System Analyst / Developer | Web Application | 2025 - 2026
 
-- Analyzed and designed the migration of an internal website from the legacy system to a new one.
-- Designed and built the performance evaluation system for civil servants, government employees and staff.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Pzquzer&show_icons=true&hide_border=true&theme=default" alt="GitHub stats for Pzquzer" />
+</p>
 
-Project: Venue (Forviz in-house product) | 2025 - 2026
-
-- Built ETL/ELT automation with n8n to pull data from source systems into the platform.
-
-Project: M-Flow (Department of Highways) | Role: System Analyst / Dev Lead | Web Application | 2023 - 2025
-
-- Integrated platform for administrative fine cases at the Bureau of Intercity Motorways, where officers compile case documents and submit them to the courts and public prosecutors.
-
-Project: Toyota CPS and Trim Pricing System (Toyota Motor / TDEM) | Role: Developer | Web Application | 2023 - 2025
-
-- Built a web application for managing prices across thousands of auto parts, which cut the manual data entry pricing analysts had been doing.
-- Implemented the back-end services in Go and the front-end screens, so price updates reach TDEM operations in real time.
-
-Project: SSM Juristic Application (AP) | Role: System Analyst / Dev Lead for Back-end | Mobile and Web Application | 2020 - 2023
-
-- Platform for the juristic persons of about 300 AP condominium and housing projects, used together with Smart World.
-
-Project: Resident platforms for real-estate developers | Role: Developer for Back-end and Back-office | Mobile and Web Application | 2020 - 2023
-
-- Smart World (AP): about 300 projects. Delivered version 2.0, including a notification queue on Firebase Cloud Messaging that supports 100,000 messages.
-- SABAI (Supalai): about 90 projects
-- Primo Plus / Primo Service and Solution (Origin Property): about 70 projects
-- Home+ (Frasers Property): about 40 projects
-
-### Back-end Developer | Two Fellows Network and Design Co., Ltd.
-
-2018 - 2020
-
-- **EXIM Knowledge Center** (Export-Import Bank of Thailand): built News & Blogs content that adapts to each employee's department and interests, plus an internal chat system.
-- **National Housing Authority:** developed the internal website and migrated the database from MySQL to Oracle.
-- **Department of Industrial Promotion:** maintained and debugged the back-end systems and fixed critical production issues.
-
-## Education
-
-**Suan Sunandha Rajabhat University** | 2014 - 2018
-
-Bachelor of Science (B.Sc.) in Information Technology, Faculty of Science and Technology
+<p align="center"><sub>Known as Tan · Based in Bangkok · Open to interesting integration problems</sub></p>
